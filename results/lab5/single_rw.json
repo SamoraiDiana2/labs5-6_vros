@@ -1,0 +1,203 @@
+[
+  {
+    "mode": "single",
+    "lock": "rw",
+    "n": 9,
+    "ratio": "5:4",
+    "capacity": 64,
+    "duration_s": 10.005145661000029,
+    "write": {
+      "threads": 1,
+      "ops": 3164780,
+      "ops_per_thread": [
+        3164780
+      ],
+      "X": 316315.2349032044,
+      "x_per_thread": 316315.2349032044,
+      "p50_us": 1.2749999314110028,
+      "p99_us": 2.964000032079639,
+      "h": 2.324706032571682,
+      "wait_sum_s": 1.4221540669643673,
+      "wait_max_ms": 1.820936000058282,
+      "w": 0.14214226510543584,
+      "mu": 3164780.0,
+      "sigma": 0.0,
+      "cv": 0.0
+    },
+    "read": {
+      "threads": 1,
+      "ops": 2531824,
+      "ops_per_thread": [
+        2531824
+      ],
+      "X": 253052.1879225635,
+      "x_per_thread": 253052.1879225635,
+      "p50_us": 0.9899999895424116,
+      "p99_us": 2.278000010846881,
+      "h": 2.301010136272624,
+      "wait_sum_s": 1.0036926059850657,
+      "wait_max_ms": 1.2711949999584249,
+      "w": 0.10031764054145166,
+      "mu": 2531824.0,
+      "sigma": 0.0,
+      "cv": 0.0
+    },
+    "total": {
+      "ops": 5696604,
+      "X1": 569367.4228257679
+    },
+    "invariants": {
+      "ok": true,
+      "capacity": 64,
+      "size": 0,
+      "max_size": 1,
+      "head": 54,
+      "tail": 54,
+      "put_count": 3557750,
+      "take_count": 3557750,
+      "final_size": 0,
+      "total_put": 3557750,
+      "total_taken_once": 3557750
+    },
+    "host": {
+      "python": "3.14.2",
+      "implementation": "CPython",
+      "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+      "logical_cores": 2
+    }
+  },
+  {
+    "mode": "single",
+    "lock": "rw",
+    "n": 9,
+    "ratio": "5:4",
+    "capacity": 64,
+    "duration_s": 10.005149646000064,
+    "write": {
+      "threads": 1,
+      "ops": 3229845,
+      "ops_per_thread": [
+        3229845
+      ],
+      "X": 322818.26002385205,
+      "x_per_thread": 322818.26002385205,
+      "p50_us": 1.2709999737126054,
+      "p99_us": 2.926000092884351,
+      "h": 2.302124432259012,
+      "wait_sum_s": 1.420741987061433,
+      "wait_max_ms": 0.4926679999925909,
+      "w": 0.14200107318029254,
+      "mu": 3229845.0,
+      "sigma": 0.0,
+      "cv": 0.0
+    },
+    "read": {
+      "threads": 1,
+      "ops": 2583876,
+      "ops_per_thread": [
+        2583876
+      ],
+      "X": 258254.60801908164,
+      "x_per_thread": 258254.60801908164,
+      "p50_us": 0.9859999181571766,
+      "p99_us": 2.2489999764729873,
+      "h": 2.280933228347873,
+      "wait_sum_s": 1.006799857944543,
+      "wait_max_ms": 1.146149000078367,
+      "w": 0.10062816585127732,
+      "mu": 2583876.0,
+      "sigma": 0.0,
+      "cv": 0.0
+    },
+    "total": {
+      "ops": 5813721,
+      "X1": 581072.8680429338
+    },
+    "invariants": {
+      "ok": true,
+      "capacity": 64,
+      "size": 0,
+      "max_size": 1,
+      "head": 48,
+      "tail": 48,
+      "put_count": 3618800,
+      "take_count": 3618800,
+      "final_size": 0,
+      "total_put": 3618800,
+      "total_taken_once": 3618800
+    },
+    "host": {
+      "python": "3.14.2",
+      "implementation": "CPython",
+      "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+      "logical_cores": 2
+    }
+  },
+  {
+    "mode": "single",
+    "lock": "rw",
+    "n": 9,
+    "ratio": "5:4",
+    "capacity": 64,
+    "duration_s": 10.005162957000039,
+    "write": {
+      "threads": 1,
+      "ops": 3210925,
+      "ops_per_thread": [
+        3210925
+      ],
+      "X": 320926.80686959723,
+      "x_per_thread": 320926.80686959723,
+      "p50_us": 1.2720000768240425,
+      "p99_us": 2.945000005638576,
+      "h": 2.3152514369273596,
+      "wait_sum_s": 1.4342731950763437,
+      "wait_max_ms": 1.370314000041617,
+      "w": 0.14335330681174613,
+      "mu": 3210925.0,
+      "sigma": 0.0,
+      "cv": 0.0
+    },
+    "read": {
+      "threads": 1,
+      "ops": 2568740,
+      "ops_per_thread": [
+        2568740
+      ],
+      "X": 256741.4454956778,
+      "x_per_thread": 256741.4454956778,
+      "p50_us": 0.988000010693213,
+      "p99_us": 2.26800000291405,
+      "h": 2.29554653680899,
+      "wait_sum_s": 1.009219157041798,
+      "wait_max_ms": 1.320224999972197,
+      "w": 0.10086983704105543,
+      "mu": 2568740.0,
+      "sigma": 0.0,
+      "cv": 0.0
+    },
+    "total": {
+      "ops": 5779665,
+      "X1": 577668.252365275
+    },
+    "invariants": {
+      "ok": true,
+      "capacity": 64,
+      "size": 0,
+      "max_size": 1,
+      "head": 8,
+      "tail": 8,
+      "put_count": 3588680,
+      "take_count": 3588680,
+      "final_size": 0,
+      "total_put": 3588680,
+      "total_taken_once": 3588680
+    },
+    "host": {
+      "python": "3.14.2",
+      "implementation": "CPython",
+      "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+      "logical_cores": 2
+    }
+  }
+]

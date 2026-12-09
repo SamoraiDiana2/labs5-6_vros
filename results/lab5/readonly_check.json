@@ -1,0 +1,36 @@
+{
+  "variant": 21,
+  "structure": "С1",
+  "capacity": 64,
+  "ok": true,
+  "static": {
+    "class": "BoundedTaskQueue",
+    "checked": [
+      "size",
+      "peek",
+      "is_empty",
+      "is_full"
+    ],
+    "findings": [],
+    "ok": true
+  },
+  "dynamic_single": {
+    "ops": 200000,
+    "size": 32,
+    "unchanged": true,
+    "invariants_ok": true
+  },
+  "dynamic_threads": {
+    "threads": 4,
+    "ops": 2388967,
+    "ops_per_thread": [
+      686809,
+      522573,
+      635589,
+      543996
+    ],
+    "size": 40,
+    "unchanged": true,
+    "invariants_ok": true
+  }
+}

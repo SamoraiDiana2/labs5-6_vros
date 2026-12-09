@@ -1,0 +1,101 @@
+[
+  {
+    "mode": "cs",
+    "lock": "global",
+    "n": 9,
+    "n_w": 5,
+    "n_r": 4,
+    "capacity": 64,
+    "samples_w": 8265165,
+    "samples_r": 6612132,
+    "t_cs_w_us": 0.4121067062926161,
+    "t_cs_r_us": 0.10856546311554797,
+    "t_cs_bar_us": 0.277199487102808,
+    "x_limit": 3607510.282402215,
+    "invariants": {
+      "ok": true,
+      "capacity": 64,
+      "size": 0,
+      "max_size": 1,
+      "head": 51,
+      "tail": 51,
+      "put_count": 9292915,
+      "take_count": 9292915,
+      "final_size": 0,
+      "total_put": 9292915,
+      "total_taken_once": 9292915
+    },
+    "host": {
+      "python": "3.14.2",
+      "implementation": "CPython",
+      "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+      "logical_cores": 2
+    }
+  },
+  {
+    "mode": "cs",
+    "lock": "global",
+    "n": 9,
+    "n_w": 5,
+    "n_r": 4,
+    "capacity": 64,
+    "samples_w": 8664015,
+    "samples_r": 6931212,
+    "t_cs_w_us": 0.39292637371318245,
+    "t_cs_r_us": 0.10302278777624274,
+    "t_cs_bar_us": 0.2640803355189871,
+    "x_limit": 3786726.4824347408,
+    "invariants": {
+      "ok": true,
+      "capacity": 64,
+      "size": 0,
+      "max_size": 1,
+      "head": 24,
+      "tail": 24,
+      "put_count": 9604120,
+      "take_count": 9604120,
+      "final_size": 0,
+      "total_put": 9604120,
+      "total_taken_once": 9604120
+    },
+    "host": {
+      "python": "3.14.2",
+      "implementation": "CPython",
+      "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+      "logical_cores": 2
+    }
+  },
+  {
+    "mode": "cs",
+    "lock": "global",
+    "n": 9,
+    "n_w": 5,
+    "n_r": 4,
+    "capacity": 64,
+    "samples_w": 8577440,
+    "samples_r": 6861952,
+    "t_cs_w_us": 0.39545649062093235,
+    "t_cs_r_us": 0.10431634614180031,
+    "t_cs_bar_us": 0.2660608708524292,
+    "x_limit": 3758538.400615288,
+    "invariants": {
+      "ok": true,
+      "capacity": 64,
+      "size": 0,
+      "max_size": 1,
+      "head": 5,
+      "tail": 5,
+      "put_count": 9605445,
+      "take_count": 9605445,
+      "final_size": 0,
+      "total_put": 9605445,
+      "total_taken_once": 9605445
+    },
+    "host": {
+      "python": "3.14.2",
+      "implementation": "CPython",
+      "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+      "logical_cores": 2
+    }
+  }
+]
