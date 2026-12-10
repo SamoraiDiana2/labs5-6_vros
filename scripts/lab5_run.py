@@ -388,7 +388,7 @@ def build_tables(series, n, capacity):
             f"{num(rwr, digits)} | {ratio(rww, gw)} | {ratio(rwr, gr)} |"
         )
     a(
-        f"| φ, частка ролі в усіх операціях | {num(g['total']['phi_w'], 4)} | "
+        f"| ф, частка ролі в усіх операціях | {num(g['total']['phi_w'], 4)} | "
         f"{num(g['total']['phi_r'], 4)} | {num(rw['total']['phi_w'], 4)} | "
         f"{num(rw['total']['phi_r'], 4)} | "
         f"{ratio(rw['total']['phi_w'], g['total']['phi_w'])} | "
