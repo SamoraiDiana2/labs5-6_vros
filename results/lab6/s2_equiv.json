@@ -1,0 +1,92 @@
+{
+  "task": "equiv",
+  "P": 3,
+  "B": 96,
+  "b": 32,
+  "t_sync_first_ms": 71.1495189998459,
+  "shard_sizes": 32,
+  "max_rel_grad_diff": 3.6758838228229342e-06,
+  "per_tensor": [
+    {
+      "tensor": 0,
+      "numel": 576,
+      "max_abs_g": 0.003483702428638935,
+      "max_abs_diff": 1.280568540096283e-08,
+      "rel": 3.6758838228229342e-06
+    },
+    {
+      "tensor": 1,
+      "numel": 64,
+      "max_abs_g": 0.003664327086880803,
+      "max_abs_diff": 8.847564458847046e-09,
+      "rel": 2.414512746562258e-06
+    },
+    {
+      "tensor": 2,
+      "numel": 73728,
+      "max_abs_g": 0.00998653657734394,
+      "max_abs_diff": 2.3283064365386963e-08,
+      "rel": 2.3314453599667705e-06
+    },
+    {
+      "tensor": 3,
+      "numel": 128,
+      "max_abs_g": 0.0061323498375713825,
+      "max_abs_diff": 6.752088665962219e-09,
+      "rel": 1.1010605795177978e-06
+    },
+    {
+      "tensor": 4,
+      "numel": 3211264,
+      "max_abs_g": 0.00838639959692955,
+      "max_abs_diff": 2.7939677238464355e-09,
+      "rel": 3.331546143913021e-07
+    },
+    {
+      "tensor": 5,
+      "numel": 512,
+      "max_abs_g": 0.010304422117769718,
+      "max_abs_diff": 1.862645149230957e-09,
+      "rel": 1.8076172811465788e-07
+    },
+    {
+      "tensor": 6,
+      "numel": 5632,
+      "max_abs_g": 0.030600249767303467,
+      "max_abs_diff": 1.1175870895385742e-08,
+      "rel": 3.6522155800594874e-07
+    },
+    {
+      "tensor": 7,
+      "numel": 11,
+      "max_abs_g": 0.07918209582567215,
+      "max_abs_diff": 1.1175870895385742e-08,
+      "rel": 1.4114138782068382e-07
+    }
+  ],
+  "steps_before_sum": 50,
+  "weight_sums": [
+    171.62890172599182,
+    171.62890172599182,
+    171.62890172599182
+  ],
+  "weight_sum_spread": 0.0,
+  "n_params": 3291915,
+  "rank": 0,
+  "restart_count": 0,
+  "host": {
+    "python": "3.14.2",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+    "sys_platform": "linux",
+    "machine": "x86_64",
+    "torch": "2.15.0+cu132",
+    "logical_cores": 2,
+    "physical_cores": null,
+    "torch_num_threads": 1,
+    "omp_num_threads": "1",
+    "conditions_before": {}
+  },
+  "wall_s": 25.637934830000177,
+  "cmd": "/home/codespace/.python/current/bin/python -m scripts.lab6_torchrun --standalone --nproc_per_node=3 -m lab6.train --task equiv --sync manual --global-batch 96 --grad-file results/lab6/grad_single.pt --threads 1 --out results/lab6/s2_equiv.json"
+}
